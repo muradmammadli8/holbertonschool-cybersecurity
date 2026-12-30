@@ -1,7 +1,1 @@
-/var/log/journal/08b575abf8ce4dc49e4f4b56419e191b/system@000663c28f6cdd45-e70e45e9826b8ee4.journal~
-/var/log/journal/08b575abf8ce4dc49e4f4b56419e191b/user-1000.journal
-/var/log/journal/08b575abf8ce4dc49e4f4b56419e191b/system.journal
-/var/log/journal/08b575abf8ce4dc49e4f4b56419e191b/user-1000@000663c28f864a07-ae625eb1e21f0858.journal~
-/var/log/dpkg.log
-/var/log/installer/cdebconf/templates.dat
-/var/log/installer/syslog
+/var/log/legacy_backup_2024.bak
