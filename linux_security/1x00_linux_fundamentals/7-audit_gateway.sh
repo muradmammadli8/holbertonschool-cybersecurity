@@ -19,7 +19,7 @@ EOF
 chown root:root "$WRAPPER"
 chmod 755 "$WRAPPER"
 
-printf '%s ALL=(root) NOPASSWD: %s ""\n' "$AUDITOR" "$WRAPPER" > "$SUDOERS"
+printf '%s ALL=(root) NOPASSWD: %s\n' "$AUDITOR" "$WRAPPER" > "$SUDOERS"
 
 chown root:root "$SUDOERS"
 chmod 440 "$SUDOERS"
