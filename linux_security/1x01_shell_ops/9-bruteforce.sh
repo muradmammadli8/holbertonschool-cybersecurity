@@ -4,5 +4,5 @@ grep "Failed password" "$1" |
 awk '{print $(NF-3)}' |
 sort |
 uniq -c |
-sort -rn |
+sort -nr |
 awk '{print $1, $2}'
