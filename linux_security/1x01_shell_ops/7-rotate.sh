@@ -9,7 +9,7 @@ for file in "$1"/*.log; do
 	[ -f "$file" ] || continue
 	
 	filename=$(basename "$file")
-	size=$(stat -c %s "$file")
+	size=$(stat -c%s "$file")
 
 	if [ "$size" -gt 1024 ]; then
 	gzip "$file"
