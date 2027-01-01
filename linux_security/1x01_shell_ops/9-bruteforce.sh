@@ -1,14 +1,7 @@
 #!/bin/bash
 
 grep "Failed password" "$1" |
-awk '{
-    for (i = 1; i < NF; i++) {
-        if ($i == "from") {
-            print $(i+1)
-            break
-        }
-    }
-}' |
+awk '{print $(NF-3)}' |
 sort |
 uniq -c |
 sort -rn |
