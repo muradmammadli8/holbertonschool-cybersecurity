@@ -1,13 +1,2 @@
 #!/bin/bash
-
-awk -F'"' '
-{
-    agents[$6]++
-}
-END {
-    for (agent in agents) {
-        if (agents[agent] < 10) {
-            print agent
-        }
-    }
-}' "$1"  | sort
+awk -F'"' '{print $6}' "$1" | sort | uniq -c | awk '$1 < 10 { $1=""; sub(/^ /, ""); print }'
